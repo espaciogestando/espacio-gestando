@@ -186,6 +186,8 @@
     padding:80px 0 32px;
     text-align:center;
   }
+  .hero-art{margin:0 auto 14px;max-width:440px;}
+  .hero-art svg{display:block;width:100%;height:auto;}
   .hero .eyebrow{display:block;margin-bottom:22px;}
   .hero h1{
     font-size:clamp(1.9rem, 6vw, 3.6rem);
@@ -226,6 +228,16 @@
     align-items:center;
     gap:10px;
   }
+  .hero-sub-link{
+    font-size:0.8rem;
+    color:var(--sage-deep);
+    opacity:0.75;
+    text-decoration:none;
+    max-width:340px;
+    text-align:center;
+    line-height:1.4;
+  }
+  .hero-sub-link:hover{opacity:1; text-decoration:underline;}
   .hero-path-label{
     font-family:'JetBrains Mono', monospace;
     font-size:0.7rem;
@@ -552,6 +564,10 @@
     margin-bottom:8px;
     padding:0;
   }
+  .com-art{margin:0 auto 40px;max-width:760px;}
+  .com-art svg{display:block;width:100%;height:auto;}
+  .org-art{margin:0 auto 40px;max-width:760px;}
+  .org-art svg{display:block;width:100%;height:auto;}
   .prof-axes-grid{
     display:grid;
     grid-template-columns:repeat(3, 1fr);
@@ -1518,6 +1534,41 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
+      <figure class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g id="sk-art" opacity=".85">
+          <path d="M20 134 C 110 122, 190 140, 270 130 S 430 120, 500 132" stroke="#a7c396" stroke-width="0.86" stroke-linecap="round" opacity=".6"/>
+          <path d="M60 142 C 150 134, 240 146, 330 140" stroke="#a7c396" stroke-width="1" stroke-linecap="round" opacity=".35"/>
+          <!-- tallo principal -->
+          <path d="M250 126 C 244 104, 270 90, 262 66 C 256 46, 236 40, 238 18" stroke="#86a97a" stroke-width="1.08" stroke-linecap="round"/>
+          <!-- ramas -->
+          <path d="M258 96 C 290 92, 316 80, 340 58" stroke="#86a97a" stroke-width="0.94" stroke-linecap="round"/>
+          <path d="M252 108 C 226 104, 204 92, 188 70" stroke="#86a97a" stroke-width="0.94" stroke-linecap="round"/>
+          <path d="M264 76 C 286 72, 300 62, 312 44" stroke="#a7c396" stroke-width="0.86" stroke-linecap="round"/>
+          <!-- hojas -->
+          <path transform="translate(250 118) rotate(-52)" d="M0 0 C -9.9 -9.1, -7.9 -20.8, 0 -26 C 7.9 -20.8, 9.9 -9.1, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
+          <path transform="translate(256 100) rotate(58)" d="M0 0 C -8.4 -7.7, -6.7 -17.6, 0 -22 C 6.7 -17.6, 8.4 -7.7, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#c6a05c" fill-opacity="0.24"/>
+          <path transform="translate(204 88) rotate(-38)" d="M0 0 C -9.1 -8.4, -7.3 -19.2, 0 -24 C 7.3 -19.2, 9.1 -8.4, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.32"/>
+          <path transform="translate(300 86) rotate(46)" d="M0 0 C -9.1 -8.4, -7.3 -19.2, 0 -24 C 7.3 -19.2, 9.1 -8.4, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
+          <path transform="translate(266 70) rotate(-40)" d="M0 0 C -7.6 -7.0, -6.1 -16.0, 0 -20 C 6.1 -16.0, 7.6 -7.0, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#c6a05c" fill-opacity="0.24"/>
+          <path transform="translate(250 52) rotate(34)" d="M0 0 C -6.8 -6.3, -5.5 -14.4, 0 -18 C 5.5 -14.4, 6.8 -6.3, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
+          <path transform="translate(330 66) rotate(28)" d="M0 0 C -7.6 -7.0, -6.1 -16.0, 0 -20 C 6.1 -16.0, 7.6 -7.0, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
+          <path transform="translate(196 76) rotate(-62)" d="M0 0 C -6.8 -6.3, -5.5 -14.4, 0 -18 C 5.5 -14.4, 6.8 -6.3, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#c6a05c" fill-opacity="0.21"/>
+          <!-- círculos: huevo / semilla / brote -->
+          <circle cx="238" cy="14" r="9" stroke="#c6a05c" stroke-width="0.94" fill="#c6a05c" fill-opacity="0.24"/>
+          <circle cx="344" cy="52" r="13" stroke="#86a97a" stroke-width="0.94" fill="#a7c396" fill-opacity="0.32"/>
+          <circle cx="344" cy="52" r="5" fill="#c6a05c" fill-opacity="0.56"/>
+          <circle cx="184" cy="64" r="10" stroke="#a7c396" stroke-width="0.94" fill="#a7c396" fill-opacity="0.28"/>
+          <circle cx="312" cy="40" r="5" stroke="#a7c396" stroke-width="0.86" fill="#fef8f2"/>
+          <circle cx="250" cy="130" r="20" stroke="#86a97a" stroke-width="0.94" fill="#a7c396" fill-opacity="0.21"/>
+          <circle cx="250" cy="130" r="9" fill="#c6a05c" fill-opacity="0.56" stroke="#c6a05c" stroke-width="0.79"/>
+          <circle cx="140" cy="100" r="4" fill="#a7c396" fill-opacity="0.42"/>
+          <circle cx="390" cy="96" r="6" stroke="#c6a05c" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.14"/>
+          <circle cx="430" cy="70" r="3" fill="#c6a05c" fill-opacity="0.42"/>
+          <circle cx="110" cy="62" r="3" fill="#c6a05c" fill-opacity="0.42"/>
+        </g>
+        </svg>
+      </figure>
       <span class="eyebrow">Psicología Perinatal y de la Primera Infancia</span>
       <h1>Un lugar para atravesar el <em>camino perinatal</em>, con acompañamiento profesional y respetuoso.</h1>
       <p class="lead">Buscar un embarazo. Atravesar un tratamiento de fertilidad. Parir. Criar en esos primeros años tan intensos. Transitar un duelo perinatal. Cada experiencia pide su propio espacio — en Espacio Gestando lo construimos con vos.</p>
@@ -1526,6 +1577,7 @@
         <div class="hero-path">
           <span class="hero-path-label">Si buscás acompañamiento</span>
           <a href="#" onclick="showView(event,'familias-view')" class="btn btn-primary">Conocer nuestras propuestas</a>
+          <a href="/maternar-lejos" class="hero-sub-link">¿Vivís fuera del país? Conocé Maternar lejos →</a>
         </div>
         <div class="hero-path">
           <span class="hero-path-label">Si sos profesional</span>
@@ -1698,6 +1750,12 @@
         <p>No todas las familias necesitan lo mismo, ni en el mismo momento. Elegí una etapa en la línea de tiempo para descubrir qué espacio se ajusta a lo que estás atravesando.</p>
       </div>
 
+      <div class="pro-banner reveal in">
+        <h3>¿Vivís fuera de tu país?</h3>
+        <p>Acompañamiento psicológico online, en español, para quienes atraviesan el embarazo, el posparto y la crianza lejos de casa.</p>
+        <a href="/maternar-lejos" class="btn btn-ghost">Conocer Maternar lejos</a>
+      </div>
+
       <div class="journey-wrap" id="journey-wrap">
         <div class="journey-line reveal in" id="journey-line">
           <div class="journey-step" data-stage="Búsqueda"><span class="journey-dot"></span><span class="journey-label">Búsqueda</span></div>
@@ -1730,11 +1788,6 @@
         </a>
       </div>
 
-      <div class="pro-banner reveal in">
-        <h3>¿Vivís fuera de tu país?</h3>
-        <p>Acompañamiento psicológico online, en español, para quienes atraviesan el embarazo, el posparto y la crianza lejos de casa.</p>
-        <a href="/maternar-lejos" class="btn btn-ghost">Conocer Maternar lejos</a>
-      </div>
 
       <div class="orient-banner reveal in">
         <h3>¿No sabés cuál de estas propuestas es para vos?</h3>
@@ -1840,6 +1893,35 @@
         <h2>Llevamos la mirada perinatal más allá del consultorio.</h2>
         <p>En Espacio Gestando acompañamos a organizaciones, instituciones y profesionales que quieren incorporar una mirada perinatal a sus prácticas, equipos y espacios de trabajo. Porque cuidar también implica transformar las condiciones en las que las personas transitan la gestación, el nacimiento, el puerperio y la crianza.</p>
       </div>
+      <figure class="org-art reveal in" aria-hidden="true">
+        <svg opacity=".9" viewBox="0 -5 760 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M40 150 C 160 120, 250 170, 380 140 S 600 120, 720 148" stroke="#a7c396" stroke-width="1.01" stroke-linecap="round"/>
+          <path d="M40 150 C 160 120, 250 170, 380 140 S 600 120, 720 148" stroke="#c6a05c" stroke-width="0.86" stroke-linecap="round" stroke-dasharray="2 7" transform="translate(0 9)"/>
+          <ellipse cx="150.0" cy="58.3" rx="11.9" ry="27.0" transform="rotate(0.0 150.0 58.3)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="175.7" cy="73.2" rx="11.9" ry="27.0" transform="rotate(60.0 175.7 73.2)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="175.7" cy="102.8" rx="11.9" ry="27.0" transform="rotate(120.0 175.7 102.8)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="150.0" cy="117.7" rx="11.9" ry="27.0" transform="rotate(180.0 150.0 117.7)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="124.3" cy="102.9" rx="11.9" ry="27.0" transform="rotate(240.0 124.3 102.9)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="124.3" cy="73.1" rx="11.9" ry="27.0" transform="rotate(300.0 124.3 73.1)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <circle cx="150" cy="88" r="10.8" fill="#c6a05c" fill-opacity="0.56" stroke="#c6a05c" stroke-width="0.79"/>
+          <ellipse cx="380.0" cy="41.5" rx="15.4" ry="35.0" transform="rotate(0.0 380.0 41.5)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="407.2" cy="52.8" rx="15.4" ry="35.0" transform="rotate(45.0 407.2 52.8)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="418.5" cy="80.0" rx="15.4" ry="35.0" transform="rotate(90.0 418.5 80.0)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="407.2" cy="107.2" rx="15.4" ry="35.0" transform="rotate(135.0 407.2 107.2)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="380.0" cy="118.5" rx="15.4" ry="35.0" transform="rotate(180.0 380.0 118.5)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="352.8" cy="107.2" rx="15.4" ry="35.0" transform="rotate(225.0 352.8 107.2)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="341.5" cy="80.0" rx="15.4" ry="35.0" transform="rotate(270.0 341.5 80.0)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <ellipse cx="352.8" cy="52.8" rx="15.4" ry="35.0" transform="rotate(315.0 352.8 52.8)" stroke="#86a97a" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.28"/>
+          <circle cx="380" cy="80" r="14.0" fill="#c6a05c" fill-opacity="0.56" stroke="#c6a05c" stroke-width="0.79"/>
+          <ellipse cx="610.0" cy="64.5" rx="11.0" ry="25.0" transform="rotate(0.0 610.0 64.5)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="633.8" cy="78.2" rx="11.0" ry="25.0" transform="rotate(60.0 633.8 78.2)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="633.8" cy="105.8" rx="11.0" ry="25.0" transform="rotate(120.0 633.8 105.8)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="610.0" cy="119.5" rx="11.0" ry="25.0" transform="rotate(180.0 610.0 119.5)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="586.2" cy="105.8" rx="11.0" ry="25.0" transform="rotate(240.0 586.2 105.8)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <ellipse cx="586.2" cy="78.2" rx="11.0" ry="25.0" transform="rotate(300.0 586.2 78.2)" stroke="#86a97a" stroke-width="0.86" fill="#a7c396" fill-opacity="0.4"/>
+          <circle cx="610" cy="92" r="10.0" fill="#c6a05c" fill-opacity="0.56" stroke="#c6a05c" stroke-width="0.79"/>
+        </svg>
+      </figure>
       <div class="pillars">
         <div class="pillar reveal in">
           <span class="stage-tag">Propuestas ya desarrolladas</span>
@@ -1920,6 +2002,26 @@
         <h2>Una comunidad que se construye entre todos.</h2>
         <p>Un espacio pensado para profesionales de la perinatalidad y la primera infancia — para encontrarnos, compartir y construir conocimiento en conjunto.</p>
       </div>
+
+      <figure class="com-art reveal in" aria-hidden="true">
+        <svg opacity=".9" viewBox="0 25 760 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M150 105 L270 62 L380 100 L500 58 L610 98" stroke="#c6a05c" stroke-width="0.94" stroke-linecap="round" stroke-dasharray="2 7"/>
+          <path d="M270 62 L330 140 L380 100 L440 142 L500 58" stroke="#a7c396" stroke-width="1" stroke-linecap="round" opacity=".6"/>
+          <circle cx="150" cy="105" r="22" stroke="#a7c396" stroke-width="0.94"/>
+          <circle cx="150" cy="105" r="11" fill="#eef2e6" stroke="#a7c396" stroke-width="0.94"/>
+          <circle cx="270" cy="62" r="16" stroke="#86a97a" stroke-width="0.94"/>
+          <circle cx="270" cy="62" r="7" fill="#a7c396" fill-opacity="0.35" stroke="#86a97a" stroke-width="0.86"/>
+          <circle cx="380" cy="100" r="26" stroke="#86a97a" stroke-width="0.94"/>
+          <circle cx="380" cy="100" r="13" fill="#eef2e6" stroke="#86a97a" stroke-width="0.94"/>
+          <circle cx="380" cy="100" r="4" fill="#c6a05c"/>
+          <circle cx="500" cy="58" r="18" stroke="#a7c396" stroke-width="0.94"/>
+          <circle cx="500" cy="58" r="8" fill="#eef2e6" stroke="#a7c396" stroke-width="0.86"/>
+          <circle cx="610" cy="98" r="22" stroke="#86a97a" stroke-width="0.94"/>
+          <circle cx="610" cy="98" r="11" fill="#a7c396" fill-opacity="0.35" stroke="#86a97a" stroke-width="0.86"/>
+          <circle cx="330" cy="140" r="6" stroke="#a7c396" stroke-width="0.86" fill="#eef2e6"/>
+          <circle cx="440" cy="142" r="6" stroke="#a7c396" stroke-width="0.86" fill="#eef2e6"/>
+        </svg>
+      </figure>
 
       <div class="prof-axes-grid prof-axes-grid-4">
         <div class="prof-axis reveal in">
