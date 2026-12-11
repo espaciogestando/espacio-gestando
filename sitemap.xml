@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://espaciogestando.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://espaciogestando.com/</loc></url>
+  <url><loc>https://espaciogestando.com/familias</loc></url>
+  <url><loc>https://espaciogestando.com/familias/acompanamiento-individual</loc></url>
+  <url><loc>https://espaciogestando.com/familias/espacios-grupales</loc></url>
+  <url><loc>https://espaciogestando.com/maternar-lejos</loc></url>
+  <url><loc>https://espaciogestando.com/organizaciones</loc></url>
+  <url><loc>https://espaciogestando.com/organizaciones/talleres</loc></url>
+  <url><loc>https://espaciogestando.com/comunidad</loc></url>
+  <url><loc>https://espaciogestando.com/comunidad/sumarte</loc></url>
+  <url><loc>https://espaciogestando.com/relatos-de-parto</loc></url>
+  <url><loc>https://espaciogestando.com/contenidos</loc></url>
+  <url><loc>https://espaciogestando.com/preguntas-frecuentes</loc></url>
+  <url><loc>https://espaciogestando.com/nuestra-historia</loc></url>
 </urlset>
