@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://espaciogestando.com/</loc></url>
-  <url><loc>https://espaciogestando.com/familias</loc></url>
-  <url><loc>https://espaciogestando.com/familias/acompanamiento-individual</loc></url>
-  <url><loc>https://espaciogestando.com/familias/espacios-grupales</loc></url>
-  <url><loc>https://espaciogestando.com/maternar-lejos</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://espaciogestando.com/psicologa-perinatal-online-en-espanol</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://espaciogestando.com/organizaciones</loc></url>
-  <url><loc>https://espaciogestando.com/organizaciones/talleres</loc></url>
-  <url><loc>https://espaciogestando.com/comunidad</loc></url>
-  <url><loc>https://espaciogestando.com/comunidad/sumarte</loc></url>
-  <url><loc>https://espaciogestando.com/relatos-de-parto</loc></url>
-  <url><loc>https://espaciogestando.com/contenidos</loc></url>
-  <url><loc>https://espaciogestando.com/preguntas-frecuentes</loc></url>
-  <url><loc>https://espaciogestando.com/nuestra-historia</loc></url>
+  <url><loc>https://espaciogestando.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://espaciogestando.com/familias</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://espaciogestando.com/familias/acompanamiento-individual</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://espaciogestando.com/familias/espacios-grupales</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://espaciogestando.com/maternar-lejos</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://espaciogestando.com/psicologa-perinatal-online-en-espanol</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://espaciogestando.com/comunidad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://espaciogestando.com/organizaciones</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://espaciogestando.com/organizaciones/talleres</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://espaciogestando.com/relatos-de-parto</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://espaciogestando.com/contenidos</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://espaciogestando.com/preguntas-frecuentes</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://espaciogestando.com/nuestra-historia</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
 </urlset>
