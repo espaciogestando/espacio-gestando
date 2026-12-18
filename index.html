@@ -1147,6 +1147,12 @@
   }
   .relatos-teaser .btn-ghost:hover{background:var(--bg);color:var(--sage-deep);}
 
+  .guia-teaser{justify-content:flex-start;gap:28px;}
+  .guia-teaser img{width:96px;height:auto;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,0.22);display:block;flex:none;}
+  .guia-teaser .guia-teaser-txt{flex:1;min-width:220px;}
+  .guia-teaser .guia-teaser-eyebrow{display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;opacity:0.8;margin-bottom:8px;}
+  @media (max-width:720px){.guia-teaser{align-items:flex-start;}.guia-teaser img{width:84px;}}
+
   /* ---------- PROFESIONALES ---------- */
   #profesionales{
     background:var(--card);
@@ -1553,43 +1559,8 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <figure class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 520 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g id="sk-art" opacity=".85">
-          <path d="M20 134 C 110 122, 190 140, 270 130 S 430 120, 500 132" stroke="#a7c396" stroke-width="0.86" stroke-linecap="round" opacity=".6"/>
-          <path d="M60 142 C 150 134, 240 146, 330 140" stroke="#a7c396" stroke-width="1" stroke-linecap="round" opacity=".35"/>
-          <!-- tallo principal -->
-          <path d="M250 126 C 244 104, 270 90, 262 66 C 256 46, 236 40, 238 18" stroke="#86a97a" stroke-width="1.08" stroke-linecap="round"/>
-          <!-- ramas -->
-          <path d="M258 96 C 290 92, 316 80, 340 58" stroke="#86a97a" stroke-width="0.94" stroke-linecap="round"/>
-          <path d="M252 108 C 226 104, 204 92, 188 70" stroke="#86a97a" stroke-width="0.94" stroke-linecap="round"/>
-          <path d="M264 76 C 286 72, 300 62, 312 44" stroke="#a7c396" stroke-width="0.86" stroke-linecap="round"/>
-          <!-- hojas -->
-          <path transform="translate(250 118) rotate(-52)" d="M0 0 C -9.9 -9.1, -7.9 -20.8, 0 -26 C 7.9 -20.8, 9.9 -9.1, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
-          <path transform="translate(256 100) rotate(58)" d="M0 0 C -8.4 -7.7, -6.7 -17.6, 0 -22 C 6.7 -17.6, 8.4 -7.7, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#c6a05c" fill-opacity="0.24"/>
-          <path transform="translate(204 88) rotate(-38)" d="M0 0 C -9.1 -8.4, -7.3 -19.2, 0 -24 C 7.3 -19.2, 9.1 -8.4, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.32"/>
-          <path transform="translate(300 86) rotate(46)" d="M0 0 C -9.1 -8.4, -7.3 -19.2, 0 -24 C 7.3 -19.2, 9.1 -8.4, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
-          <path transform="translate(266 70) rotate(-40)" d="M0 0 C -7.6 -7.0, -6.1 -16.0, 0 -20 C 6.1 -16.0, 7.6 -7.0, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#c6a05c" fill-opacity="0.24"/>
-          <path transform="translate(250 52) rotate(34)" d="M0 0 C -6.8 -6.3, -5.5 -14.4, 0 -18 C 5.5 -14.4, 6.8 -6.3, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
-          <path transform="translate(330 66) rotate(28)" d="M0 0 C -7.6 -7.0, -6.1 -16.0, 0 -20 C 6.1 -16.0, 7.6 -7.0, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#a7c396" fill-opacity="0.35"/>
-          <path transform="translate(196 76) rotate(-62)" d="M0 0 C -6.8 -6.3, -5.5 -14.4, 0 -18 C 5.5 -14.4, 6.8 -6.3, 0 0 Z" stroke="#86a97a" stroke-width="0.86" stroke-linejoin="round" fill="#c6a05c" fill-opacity="0.21"/>
-          <!-- círculos: huevo / semilla / brote -->
-          <circle cx="238" cy="14" r="9" stroke="#c6a05c" stroke-width="0.94" fill="#c6a05c" fill-opacity="0.24"/>
-          <circle cx="344" cy="52" r="13" stroke="#86a97a" stroke-width="0.94" fill="#a7c396" fill-opacity="0.32"/>
-          <circle cx="344" cy="52" r="5" fill="#c6a05c" fill-opacity="0.56"/>
-          <circle cx="184" cy="64" r="10" stroke="#a7c396" stroke-width="0.94" fill="#a7c396" fill-opacity="0.28"/>
-          <circle cx="312" cy="40" r="5" stroke="#a7c396" stroke-width="0.86" fill="#fef8f2"/>
-          <circle cx="250" cy="130" r="20" stroke="#86a97a" stroke-width="0.94" fill="#a7c396" fill-opacity="0.21"/>
-          <circle cx="250" cy="130" r="9" fill="#c6a05c" fill-opacity="0.56" stroke="#c6a05c" stroke-width="0.79"/>
-          <circle cx="140" cy="100" r="4" fill="#a7c396" fill-opacity="0.42"/>
-          <circle cx="390" cy="96" r="6" stroke="#c6a05c" stroke-width="0.86" fill="#c6a05c" fill-opacity="0.14"/>
-          <circle cx="430" cy="70" r="3" fill="#c6a05c" fill-opacity="0.42"/>
-          <circle cx="110" cy="62" r="3" fill="#c6a05c" fill-opacity="0.42"/>
-        </g>
-        </svg>
-      </figure>
       <span class="eyebrow">Psicología Perinatal y de la Primera Infancia</span>
-      <h1>Un lugar para atravesar el <em>camino perinatal</em>, con acompañamiento profesional y respetuoso.</h1>
+      <h1>Un lugar para atravesar el <em>camino perinatal</em>, con acompañamiento profesional y respetuoso</h1>
       <p class="lead">Buscar un embarazo. Atravesar un tratamiento de fertilidad. Parir. Criar en esos primeros años tan intensos. Transitar un duelo perinatal. Cada experiencia pide su propio espacio — en Espacio Gestando lo construimos con vos.</p>
       <p class="trust-line">Profesionales con formación en Psicología Perinatal y de la Primera Infancia<br>Atención presencial en Colón (Buenos Aires) y online</p>
       <div class="hero-paths">
@@ -1616,7 +1587,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Quiénes somos</span>
-        <h2>Un lugar dedicado a lo perinatal.</h2>
+        <h2>Un lugar dedicado a lo perinatal</h2>
         <p>La llegada de un hijo transforma la vida mucho antes del nacimiento. A veces trae alegría. Otras veces incertidumbre, preguntas, pérdidas o emociones difíciles de poner en palabras. Creemos que atravesar esos momentos de manera acompañada hace una diferencia.</p>
       </div>
 
@@ -1639,6 +1610,16 @@
   <!-- CONTENIDO EDITORIAL: RELATOS Y ARTÍCULOS -->
   <section id="relatos-teaser-section" style="padding-top:0; padding-bottom:64px;">
     <div class="wrap" style="display:flex; flex-direction:column; gap:20px;">
+      <div class="relatos-teaser guia-teaser reveal">
+        <img src="/guia-preparando-el-nacimiento.jpg" alt="Portada de la guía Preparando el nacimiento" width="640" height="905" loading="lazy">
+        <div class="guia-teaser-txt">
+          <span class="guia-teaser-eyebrow">Guías</span>
+          <h3>Preparando el nacimiento</h3>
+          <p>Un cuaderno para pensar, imaginar y habitar el umbral.</p>
+        </div>
+        <a href="/guias" class="btn btn-ghost" onclick="showView(event,'guias-view')">Conocer la guía →</a>
+      </div>
+
       <div class="relatos-teaser reveal">
         <div>
           <h3>Relatos de Parto</h3>
@@ -1680,7 +1661,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Preguntas frecuentes</span>
-        <h2>Antes de escribirnos.</h2>
+        <h2>Antes de escribirnos</h2>
       </div>
       <div class="faq-list">
         <details class="faq-item reveal">
@@ -1708,7 +1689,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Contacto</span>
-        <h2>Nos encantaría escucharte.</h2>
+        <h2>Nos encantaría escucharte</h2>
         <p>Escribinos para consultas, turnos, ideas o propuestas — o para contarnos en qué podemos acompañarte.</p>
       </div>
 
@@ -1758,7 +1739,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow">Para familias</span>
-        <h2>Acompañamos cada etapa del camino perinatal.</h2>
+        <h2>Acompañamos cada etapa del camino perinatal</h2>
         <p>No todas las familias necesitan lo mismo, ni en el mismo momento. Elegí una etapa en la línea de tiempo para descubrir qué espacio se ajusta a lo que estás atravesando.</p>
       </div>
 
@@ -1816,7 +1797,7 @@
       <a href="/familias" onclick="showView(event,'familias-view')" class="back-link">&larr; Volver a Familias</a>
       <div class="section-head reveal in">
         <span class="eyebrow">Acompañamiento individual</span>
-        <h2>Un espacio propio para cada proceso.</h2>
+        <h2>Un espacio propio para cada proceso</h2>
         <p>Sesiones uno a uno con una psicóloga perinatal, para lo que cada momento necesite.</p>
       </div>
       <div class="pillars">
@@ -1862,7 +1843,7 @@
       <a href="/familias" onclick="showView(event,'familias-view')" class="back-link">&larr; Volver a Familias</a>
       <div class="section-head reveal in">
         <span class="eyebrow">Espacios grupales</span>
-        <h2>Acompañarse entre pares.</h2>
+        <h2>Acompañarse entre pares</h2>
         <p>Grupos reducidos para compartir con otras familias que están atravesando un momento parecido.</p>
       </div>
       <div class="pillars">
@@ -1902,7 +1883,7 @@
       <a href="/" onclick="showHome(event)" class="back-link">&larr; Volver al inicio</a>
       <div class="section-head reveal in">
         <span class="eyebrow">Organizaciones</span>
-        <h2>Llevamos la mirada perinatal más allá del consultorio.</h2>
+        <h2>Llevamos la mirada perinatal más allá del consultorio</h2>
         <p>En Espacio Gestando acompañamos a organizaciones, instituciones y profesionales que quieren incorporar una mirada perinatal a sus prácticas, equipos y espacios de trabajo. Porque cuidar también implica transformar las condiciones en las que las personas transitan la gestación, el nacimiento, el puerperio y la crianza.</p>
       </div>
       <figure class="org-art reveal in" aria-hidden="true">
@@ -1960,7 +1941,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow">Propuestas ya desarrolladas</span>
-        <h2>Talleres para acompañar a los equipos.</h2>
+        <h2>Talleres para acompañar a los equipos</h2>
         <p>Contamos con talleres pensados para acompañar a colaboradores y colaboradoras en distintos momentos: desde la preparación para la llegada de un bebé hasta los primeros tiempos después del nacimiento y el regreso a la actividad laboral.</p>
         <p>Cada propuesta combina información actualizada, recursos prácticos y un espacio de intercambio y reflexión, desde una mirada integral del cuidado.</p>
       </div>
@@ -2011,7 +1992,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow">Para profesionales</span>
-        <h2>Una comunidad que se construye entre todos.</h2>
+        <h2>Una comunidad que se construye entre todos</h2>
         <p>Un espacio pensado para profesionales de la perinatalidad y la primera infancia — para encontrarnos, compartir y construir conocimiento en conjunto.</p>
       </div>
 
@@ -2084,7 +2065,7 @@
 
       <div id="recursos-posts" class="section-head reveal in">
         <span class="eyebrow">Instagram</span>
-        <h2>Lo último que compartimos.</h2>
+        <h2>Lo último que compartimos</h2>
         <p>Una muestra de los temas que trabajamos en Espacio Gestando.</p>
       </div>
 
@@ -2169,7 +2150,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow">Sumarte a Gestando</span>
-        <h2>Contanos cómo te gustaría participar.</h2>
+        <h2>Contanos cómo te gustaría participar</h2>
         <p>Escribir un artículo, proponer una actividad, colaborar en un proyecto o sumarte al equipo — todo empieza acá. No hace falta tener todo definido, alcanza con contarnos la idea.</p>
       </div>
 
@@ -2219,7 +2200,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow">Preguntas frecuentes</span>
-        <h2>Todo lo que quizás quieras saber.</h2>
+        <h2>Todo lo que quizás quieras saber</h2>
       </div>
       <div class="faq-list">
         <details class="faq-item reveal in">
@@ -2275,7 +2256,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow">Guías</span>
-        <h2>Guías para acompañar tu camino perinatal.</h2>
+        <h2>Guías para acompañar tu camino perinatal</h2>
         <p>Recursos y herramientas creados por psicólogas perinatales para que puedas ponerle cuerpo y palabras a lo que este camino va despertando en vos.</p>
       </div>
 
@@ -2343,7 +2324,7 @@
 
       <div class="section-head reveal in">
         <span class="eyebrow" style="color:var(--sage-deep);">Relatos de Parto</span>
-        <h2 style="color:var(--sage-deep);">Porque cada nacimiento merece ser contado.</h2>
+        <h2 style="color:var(--sage-deep);">Porque cada nacimiento merece ser contado</h2>
         <p>Todos los jueves compartimos un nuevo relato, en texto, audio o video: historias reales que nos ayudan a mirarnos y acompañarnos un poco más.</p>
       </div>
 
