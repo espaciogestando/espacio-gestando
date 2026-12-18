@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /gracias
 Allow: /
 
 Sitemap: https://espaciogestando.com/sitemap.xml

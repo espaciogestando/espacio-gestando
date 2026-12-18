@@ -1217,6 +1217,11 @@
     gap:24px;
   }
   /* GUÍAS */
+  /* GRACIAS */
+  .gracias-box{max-width:620px;margin:40px auto 0;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:48px 32px;}
+  .gracias-box h2{margin:0 0 16px;color:var(--sage-deep);}
+  .gracias-box p{line-height:1.7;margin:0 0 14px;}
+  .gracias-aviso{font-size:.92rem;opacity:.75;margin-top:22px !important;}
   .guia-card{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;max-width:900px;margin:0 auto;}
   .guia-card img{width:100%;height:auto;border-radius:14px;box-shadow:0 10px 28px rgba(70,107,67,0.15);display:block;}
   .guia-card h3{font-size:1.5rem;line-height:1.25;margin:0 0 6px;color:var(--sage-deep);}
@@ -2246,6 +2251,22 @@
   </section>
 </div>
 
+<!-- VISTA: GRACIAS POR LA COMPRA -->
+<div id="gracias-view" style="display:none;">
+  <section>
+    <div class="wrap">
+      <div class="gracias-box">
+        <span class="eyebrow">Guías</span>
+        <h2>¡Gracias por tu compra!</h2>
+        <p>Te estamos enviando el enlace de descarga a tu mail.</p>
+        <p>Si no llega en unos minutos, revisá la carpeta de spam.</p>
+        <p class="gracias-aviso">Volvemos a la web de Espacio Gestando en <span id="gracias-seg">10</span> segundos.</p>
+        <a href="/" onclick="showHome(event)" class="btn btn-primary">Volver a Espacio Gestando</a>
+      </div>
+    </div>
+  </section>
+</div>
+
 <!-- VISTA: GUÍAS -->
 <div id="guias-view" style="display:none;">
   <section>
@@ -2255,7 +2276,7 @@
       <div class="section-head reveal in">
         <span class="eyebrow">Guías</span>
         <h2>Guías para acompañar tu camino perinatal.</h2>
-        <p>Materiales para leer, pensar y completar a tu ritmo, escritos desde nuestro trabajo con familias.</p>
+        <p>Recursos y herramientas creados por psicólogas perinatales para que puedas ponerle cuerpo y palabras a lo que este camino va despertando en vos.</p>
       </div>
 
       <div class="guia-card reveal in">
@@ -2264,7 +2285,7 @@
           <h3>Preparando el nacimiento</h3>
           <p class="guia-sub">Un cuaderno para pensar, imaginar y habitar el umbral</p>
           <p>Para quienes esperan un bebé y quieren prepararse para el nacimiento con algo más que una lista de pendientes, en soledad o junto a quien acompaña. Se puede empezar a mitad del embarazo e ir completando con el paso de las semanas.</p>
-          <p>Se recorre lo que se imagina, la propia historia, la escena, los derechos y el encuentro con el bebé.</p>
+          <p>Página a página, se recorre lo que se imagina, la propia historia, la escena, los derechos y el encuentro con el bebé.</p>
           <p>Incluye páginas para escribir, un plan de nacimiento para completar, la lista del bolso y un espacio para escribirle una carta a quien está por nacer.</p>
           <p>Para leer en pantalla o imprimir.</p>
           <p class="guia-meta">Formato PDF &middot; 58 páginas</p>
@@ -2498,7 +2519,7 @@
     }
   }
 
-  const secondaryViews = ['relatos-view','individual-view','grupal-view','organizaciones-view','comunidad-view','recursos-view','faq-view','historia-view','sumarme-view','familias-view','talleres-view','guias-view'];
+  const secondaryViews = ['relatos-view','individual-view','grupal-view','organizaciones-view','comunidad-view','recursos-view','faq-view','historia-view','sumarme-view','familias-view','talleres-view','guias-view','gracias-view'];
 
   function hideAllViews(){
     secondaryViews.forEach(id=>{
@@ -2507,8 +2528,8 @@
     });
   }
 
-  const VIEW_PATHS = {"familias-view": "/familias", "comunidad-view": "/comunidad", "organizaciones-view": "/organizaciones", "talleres-view": "/organizaciones/talleres", "individual-view": "/familias/acompanamiento-individual", "grupal-view": "/familias/espacios-grupales", "recursos-view": "/contenidos", "faq-view": "/preguntas-frecuentes", "historia-view": "/nuestra-historia", "sumarme-view": "/comunidad/sumarte", "relatos-view": "/relatos-de-parto", "guias-view": "/guias"};
-  const VIEW_TITLES = {'familias-view':'Para familias','guias-view':'Guías','comunidad-view':'Comunidad para profesionales','organizaciones-view':'Para organizaciones','talleres-view':'Talleres para organizaciones','individual-view':'Acompañamiento individual','grupal-view':'Espacios grupales','recursos-view':'Contenidos','faq-view':'Preguntas frecuentes','historia-view':'Nuestra historia','sumarme-view':'Sumarte a Gestando','relatos-view':'Relatos de Parto'};
+  const VIEW_PATHS = {"familias-view": "/familias", "comunidad-view": "/comunidad", "organizaciones-view": "/organizaciones", "talleres-view": "/organizaciones/talleres", "individual-view": "/familias/acompanamiento-individual", "grupal-view": "/familias/espacios-grupales", "recursos-view": "/contenidos", "faq-view": "/preguntas-frecuentes", "historia-view": "/nuestra-historia", "sumarme-view": "/comunidad/sumarte", "relatos-view": "/relatos-de-parto", "guias-view": "/guias", "gracias-view": "/gracias"};
+  const VIEW_TITLES = {'familias-view':'Para familias','guias-view':'Guías','gracias-view':'Gracias por tu compra','comunidad-view':'Comunidad para profesionales','organizaciones-view':'Para organizaciones','talleres-view':'Talleres para organizaciones','individual-view':'Acompañamiento individual','grupal-view':'Espacios grupales','recursos-view':'Contenidos','faq-view':'Preguntas frecuentes','historia-view':'Nuestra historia','sumarme-view':'Sumarte a Gestando','relatos-view':'Relatos de Parto'};
   const HOME_TITLE = document.title;
 
   function showView(e, viewId, priorityName){
@@ -2525,6 +2546,20 @@
           container.prepend(card);
         }
       }
+    }
+    if(window.__graciasTimer){ clearInterval(window.__graciasTimer); window.__graciasTimer = null; }
+    if(viewId === 'gracias-view'){
+      let seg = 10;
+      const el = document.getElementById('gracias-seg');
+      if(el) el.textContent = seg;
+      window.__graciasTimer = setInterval(() => {
+        seg--;
+        if(el) el.textContent = Math.max(seg,0);
+        if(seg <= 0){
+          clearInterval(window.__graciasTimer); window.__graciasTimer = null;
+          if(document.getElementById('gracias-view').style.display === 'block'){ window.location.href = '/'; }
+        }
+      }, 1000);
     }
     window.scrollTo(0,0);
     const path = VIEW_PATHS[viewId];
