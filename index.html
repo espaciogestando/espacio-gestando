@@ -1216,6 +1216,18 @@
     grid-template-columns:repeat(2, 1fr);
     gap:24px;
   }
+  /* GUÍAS */
+  .guia-card{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;max-width:900px;margin:0 auto;}
+  .guia-card img{width:100%;height:auto;border-radius:14px;box-shadow:0 10px 28px rgba(70,107,67,0.15);display:block;}
+  .guia-card h3{font-size:1.5rem;line-height:1.25;margin:0 0 6px;color:var(--sage-deep);}
+  .guia-sub{margin:0 0 16px;opacity:.8;font-style:italic;}
+  .guia-card p{margin:0 0 14px;line-height:1.65;}
+  .guia-meta{font-size:.92rem;opacity:.75;}
+  .guia-precio{font-size:1.5rem;color:var(--sage-deep);margin:18px 0 14px;}
+  .guia-notas{max-width:900px;margin:28px auto 0;font-size:.9rem;line-height:1.65;opacity:.8;}
+  .guia-notas p{margin:0 0 8px;}
+  @media(max-width:720px){.guia-card{grid-template-columns:1fr;padding:24px;gap:24px;}.guia-card img{max-width:240px;margin:0 auto;}}
+
   .res-card{
     background:var(--card);
     border:1px solid var(--line);
@@ -1501,6 +1513,7 @@
   "founder": { "@type": "Person", "name": "Eugenia Biancotti", "jobTitle": "Psicóloga" }
 }
 </script>
+<script type="text/javascript" src="https://payhip.com/payhip.js"></script>
 </head>
 <body>
 
@@ -1518,6 +1531,7 @@
       <a href="/familias" onclick="showView(event,'familias-view')">Familias</a>
       <a href="/comunidad" onclick="showView(event,'comunidad-view')">Comunidad</a>
       <a href="/organizaciones" onclick="showView(event,'organizaciones-view')">Organizaciones</a>
+      <a href="/guias" onclick="showView(event,'guias-view')">Guías</a>
       <a href="#relatos" onclick="showRelatos(event)">Relatos</a>
       <a href="#contacto" onclick="showHome(event,'contacto')">Contacto</a>
     </div>
@@ -2232,6 +2246,39 @@
   </section>
 </div>
 
+<!-- VISTA: GUÍAS -->
+<div id="guias-view" style="display:none;">
+  <section>
+    <div class="wrap">
+      <a href="/" onclick="showHome(event)" class="back-link">&larr; Volver al inicio</a>
+
+      <div class="section-head reveal in">
+        <span class="eyebrow">Guías</span>
+        <h2>Guías para acompañar tu camino perinatal.</h2>
+        <p>Materiales para leer, pensar y completar a tu ritmo, escritos desde nuestro trabajo con familias.</p>
+      </div>
+
+      <div class="guia-card reveal in">
+        <img src="/guia-preparando-el-nacimiento.jpg" alt="Portada de la guía Preparando el nacimiento" width="640" height="905" loading="lazy">
+        <div>
+          <h3>Preparando el nacimiento</h3>
+          <p class="guia-sub">Un cuaderno para pensar, imaginar y habitar el umbral</p>
+          <p>Para quienes esperan un bebé y quieren prepararse para el nacimiento con algo más que una lista de pendientes, en soledad o junto a quien acompaña. Se puede empezar a mitad del embarazo e ir completándolo con el tiempo.</p>
+          <p class="guia-meta">Formato PDF &middot; 58 páginas</p>
+          <div class="guia-precio">$25.000 <span class="guia-meta">pesos argentinos</span></div>
+          <a href="https://payhip.com/b/gdhSz" class="payhip-buy-button btn btn-primary" data-theme="none" data-product="gdhSz">Quiero mi cuaderno</a>
+        </div>
+      </div>
+
+      <div class="guia-notas">
+        <p>Después de pagar, te llega por mail el enlace para descargarlo. Si no lo ves, revisá la carpeta de spam o escribinos a <a href="mailto:hola@espaciogestando.com">hola@espaciogestando.com</a>.</p>
+        <p>Es un material digital de uso personal y de acompañamiento: no reemplaza la atención de profesionales de la salud.</p>
+        <p>¿Vivís fuera de Argentina? Escribinos y vemos cómo hacértelo llegar.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
 <!-- VISTA: NUESTRA HISTORIA (Cómo nació Espacio Gestando + manifiesto) -->
 <div id="historia-view" style="display:none;">
   <section>
@@ -2447,7 +2494,7 @@
     }
   }
 
-  const secondaryViews = ['relatos-view','individual-view','grupal-view','organizaciones-view','comunidad-view','recursos-view','faq-view','historia-view','sumarme-view','familias-view','talleres-view'];
+  const secondaryViews = ['relatos-view','individual-view','grupal-view','organizaciones-view','comunidad-view','recursos-view','faq-view','historia-view','sumarme-view','familias-view','talleres-view','guias-view'];
 
   function hideAllViews(){
     secondaryViews.forEach(id=>{
@@ -2456,8 +2503,8 @@
     });
   }
 
-  const VIEW_PATHS = {"familias-view": "/familias", "comunidad-view": "/comunidad", "organizaciones-view": "/organizaciones", "talleres-view": "/organizaciones/talleres", "individual-view": "/familias/acompanamiento-individual", "grupal-view": "/familias/espacios-grupales", "recursos-view": "/contenidos", "faq-view": "/preguntas-frecuentes", "historia-view": "/nuestra-historia", "sumarme-view": "/comunidad/sumarte", "relatos-view": "/relatos-de-parto"};
-  const VIEW_TITLES = {'familias-view':'Para familias','comunidad-view':'Comunidad para profesionales','organizaciones-view':'Para organizaciones','talleres-view':'Talleres para organizaciones','individual-view':'Acompañamiento individual','grupal-view':'Espacios grupales','recursos-view':'Contenidos','faq-view':'Preguntas frecuentes','historia-view':'Nuestra historia','sumarme-view':'Sumarte a Gestando','relatos-view':'Relatos de Parto'};
+  const VIEW_PATHS = {"familias-view": "/familias", "comunidad-view": "/comunidad", "organizaciones-view": "/organizaciones", "talleres-view": "/organizaciones/talleres", "individual-view": "/familias/acompanamiento-individual", "grupal-view": "/familias/espacios-grupales", "recursos-view": "/contenidos", "faq-view": "/preguntas-frecuentes", "historia-view": "/nuestra-historia", "sumarme-view": "/comunidad/sumarte", "relatos-view": "/relatos-de-parto", "guias-view": "/guias"};
+  const VIEW_TITLES = {'familias-view':'Para familias','guias-view':'Guías','comunidad-view':'Comunidad para profesionales','organizaciones-view':'Para organizaciones','talleres-view':'Talleres para organizaciones','individual-view':'Acompañamiento individual','grupal-view':'Espacios grupales','recursos-view':'Contenidos','faq-view':'Preguntas frecuentes','historia-view':'Nuestra historia','sumarme-view':'Sumarte a Gestando','relatos-view':'Relatos de Parto'};
   const HOME_TITLE = document.title;
 
   function showView(e, viewId, priorityName){
@@ -2596,7 +2643,7 @@
     const map = {
       '#familias':'familias-view', '#comunidad':'comunidad-view',
       '#organizaciones':'organizaciones-view', '#relatos':'relatos-view',
-      '#preguntas':'faq-view'
+      '#preguntas':'faq-view', '#guias':'guias-view'
     };
     const h = window.location.hash;
     const byPath = Object.keys(VIEW_PATHS).find(k => VIEW_PATHS[k] === location.pathname.replace(/\/$/,''));
